@@ -1,0 +1,33 @@
+# Local firmware credentials and generated ESP-IDF files
+firmware/main/station_config.h
+firmware/build*/
+firmware/sdkconfig
+firmware/sdkconfig.old
+firmware/managed_components/
+
+# Local authentication and service configuration
+*.passwd
+*.passwd.*
+.env
+.env.*
+!.env.example
+config.local.ps1
+mosquitto.local.conf
+
+# Python environment, runtime data and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+data/
+*.csv
+*.log
+
+# Local editor and OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+~$*
+*.bak
+*_bak*

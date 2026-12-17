@@ -1,0 +1,9 @@
+# Windows Mosquitto 2.1.x. Replace all <...> fields before running.
+# Use forward slashes for paths.
+listener 1883 <BROKER_IPV4>
+listener_allow_anonymous false
+global_plugin <MOSQUITTO_DIR>/mosquitto_password_file.dll
+plugin_opt_password_file <PASSWORD_FILE_PATH>
+persistence false
+log_dest stdout
+log_type all
